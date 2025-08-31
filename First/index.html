@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+    <meta charset="UTF-8">
+    <title>WordWave 🌊</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1 class="logo">WordWave 🌊</h1>
+            <nav>
+                <ul>
+                    <li><a href="#" id="home-link">Home</a></li>
+                    <li><a href="#" id="blogs-link">Blogs</a></li>
+                    <li><a href="#" id="contact-link">Contact Us</a></li>
+                </ul>
+            </nav>
+            <div>
+                <label class="switch">
+                    <input type="checkbox" id="darkModeToggle">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section id="home-section" class="section">
+            <div class="hero">
+                <div class="hero-content">
+                    <h2>Welcome to <span class="highlight">My Website 🌟</span></h2>
+                    <p>
+                        Discover engaging articles, explore exciting blogs, and get in touch with us easily.
+                    </p>
+                    <button id="explore-btn">🚀 Explore Blogs</button>
+                </div>
+            </div>
+            <div class="features">
+                <div class="feature-card">
+                    <div class="icon">⚡</div>
+                    <h3>Fast Blogs</h3>
+                    <p>Read blogs quickly with smooth navigation and clean design.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📚</div>
+                    <h3>Quality Content</h3>
+                    <p>Enjoy handpicked articles crafted with care and clarity.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📞</div>
+                    <h3>Easy Contact</h3>
+                    <p>Get in touch with us instantly for queries and feedback.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="blogs-section" class="section">
+            <h2>Latest Blogs</h2>
+            <div id="blog-container"></div>
+            <div class="pagination">
+                <button id="prev-btn">Previous</button>
+                <button id="next-btn">Next</button>
+                <div id="page-numbers"></div> <button id="next-btn">Next</button>
+                <button id="reload-btn">Reload</button>
+            </div>
+        </section>
+        
+        <section id="contact-section" class="section">
+            <h2>Contact Us</h2>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
